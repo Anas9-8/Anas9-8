@@ -1,21 +1,32 @@
-# Anas Haj Naeif
+<a href="https://anas9-8.github.io/"><img src="bilder/haus.jpg" width="100%" alt="A modern building by the river in the evening. Behind each of the six lit windows is one project."></a>
 
-I know how lab data is created, and I build systems that process it.
+<h1 align="center">Anas Haj Naeif</h1>
 
-I am a state-certified biotechnology assistant (BTA, 2024) and completed training in machine learning engineering and MLOps (09/2025 to 03/2026). Today I work in digital transformation at a university, where I am responsible for process automation (RPA). I live in Heidelberg, Germany.
+<p align="center"><b>I know the laboratory, and I build systems that take work off people.</b><br>State-certified biotechnology assistant, today responsible for process automation (RPA) at a university. Heidelberg, Germany.</p>
 
-### [Open my portfolio: five projects to try in 3D](https://anas9-8.github.io/)
+<p align="center"><a href="https://anas9-8.github.io/"><img src="bilder/demo.svg" height="48" alt="Enter the building"></a></p>
 
-| | Project | What it shows |
-|---|---|---|
-| **Lab** | [ARIA](https://anas9-8.github.io/aria/) · [code](https://github.com/Anas9-8/ARIA-Automated-Root-cause-Intelligence-for-Analytical-Laboratories) | Quality control for lab analysers with six Westgard rules: release, watch or stop |
-| **Data** | [biosamples-mcp](https://anas9-8.github.io/biosamples/) · [code](https://github.com/Anas9-8/biosamples-mcp) | Turns a sentence into a clean sample record and asks for what is missing |
-| **Data** | [HealthAlliance](https://anas9-8.github.io/healthalliance/) · [code](https://github.com/Anas9-8/HealthAlliance-DataSpace-MLOps) | The whole path of a prediction service, with an openly weak model |
-| **Automation** | [Sovereign Document Agent](https://anas9-8.github.io/dokumente/) · [code](https://github.com/Anas9-8/sovereign-document-agent) | Questions to documents, answered on the own computer, with evidence |
-| **Automation** | [Form intake](https://anas9-8.github.io/formular/) · [code](https://github.com/Anas9-8/form-intake-automation) | A UiPath robot checks order forms, a person decides unclear cases |
+## Six windows, six problems
 
-All projects use synthetic or public data and were built with the help of AI tools. Each repository contains a simple explanation in German (`ERKLAERUNG.md`).
+<table>
+<tr><td width="33%" valign="top"><a href="https://anas9-8.github.io/rechnungen/"><img src="bilder/rechnungen.jpg" width="100%" alt="Invoice intake"></a><br><b>Which invoice is forged?</b><br>Invoice intake: A robot checks e-invoices with nine rules before money is paid. The same process in UiPath and n8n.<br><br><sub>UiPath · n8n · XRechnung · SQL</sub><br><br><a href="https://anas9-8.github.io/rechnungen/"><b>3D demo</b></a> · <a href="https://github.com/Anas9-8/invoice-intake-automation">Code</a></td><td width="33%" valign="top"><a href="https://anas9-8.github.io/labor/"><img src="bilder/labor.jpg" width="100%" alt="Virtual Lab"></a><br><b>Where is the DNA?</b><br>Virtual Lab: A laboratory protocol becomes a 3D procedure. Every step with its page in the handbook.<br><br><sub>JavaScript · three.js · Blender</sub><br><br><a href="https://anas9-8.github.io/labor/"><b>3D demo</b></a> · <a href="https://github.com/Anas9-8/Anas9-8.github.io/tree/main/labor">Code</a></td><td width="33%" valign="top"><a href="https://anas9-8.github.io/aria/"><img src="bilder/aria.jpg" width="100%" alt="ARIA"></a><br><b>May this analyser measure today?</b><br>ARIA: Checks control samples and the average of the patients, and explains every stop.<br><br><sub>Python · pandas · FastAPI</sub><br><br><a href="https://anas9-8.github.io/aria/"><b>3D demo</b></a> · <a href="https://github.com/Anas9-8/ARIA-Automated-Root-cause-Intelligence-for-Analytical-Laboratories">Code</a></td></tr>
+<tr><td width="33%" valign="top"><a href="https://anas9-8.github.io/dokumente/"><img src="bilder/dokumente.jpg" width="100%" alt="Document Agent"></a><br><b>How does the AI know that?</b><br>Document Agent: Answers from the valid instruction only, with the exact place, on your own computer.<br><br><sub>Python · Ollama · ChromaDB</sub><br><br><a href="https://anas9-8.github.io/dokumente/"><b>3D demo</b></a> · <a href="https://github.com/Anas9-8/sovereign-document-agent">Code</a></td><td width="33%" valign="top"><a href="https://anas9-8.github.io/biosamples/"><img src="bilder/biosamples.jpg" width="100%" alt="biosamples-mcp"></a><br><b>What is in this tube?</b><br>biosamples-mcp: Turns a sentence into a sample record and asks about gaps. A tool for AI assistants.<br><br><sub>Python · MCP · REST API</sub><br><br><a href="https://anas9-8.github.io/biosamples/"><b>3D demo</b></a> · <a href="https://github.com/Anas9-8/biosamples-mcp">Code</a></td><td width="33%" valign="top"><a href="https://anas9-8.github.io/healthalliance/"><img src="bilder/healthalliance.jpg" width="100%" alt="HealthAlliance"></a><br><b>Who gets the first call?</b><br>HealthAlliance: Fixed rules say what a patient needs, a model only sorts the calls. With honest numbers.<br><br><sub>MLflow · DVC · Airflow · Docker · Kubernetes</sub><br><br><a href="https://anas9-8.github.io/healthalliance/"><b>3D demo</b></a> · <a href="https://github.com/Anas9-8/HealthAlliance-DataSpace-MLOps">Code</a></td></tr>
+</table>
+
+Every project runs in the browser without signing up, has tests, a blueprint in BPMN 2.0 and an honest list of limits.
+
+## From the lab to automation
+
+| | |
+|---|---|
+| **2024** | State-certified biotechnology assistant: how samples and measurements are made |
+| **09/2025 – 03/2026** | Training in machine learning engineering and MLOps |
+| **Today** | Digital transformation at a university, responsible for robotic process automation |
+
+**Languages:** Arabic (native) · German C1 · English C1
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/anas-haj-naeif-13b3a63a9)
 
 **Training project in a team:** [Rakuten MLOps](https://github.com/flemerb/rakproj), sorting products into 27 categories.
 
-**Languages:** Arabic (native), German C1, English C1 · [LinkedIn](https://www.linkedin.com/in/anas-haj-naeif-13b3a63a9)
+<sub>All projects use invented or public data and were built with the help of AI tools. Each repository contains a simple explanation in German (<code>ERKLAERUNG.md</code>).</sub>
