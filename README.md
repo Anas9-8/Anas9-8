@@ -20,10 +20,10 @@ Every project runs in the browser without signing up, has tests, a blueprint in 
 | | |
 |---|---|
 | **2024** | State-certified biotechnology assistant: how samples and measurements are made |
-| **09/2025 – 03/2026** | Training in machine learning engineering and MLOps |
+| **2025 – 2026** | Training in machine learning engineering and MLOps |
 | **Today** | Digital transformation at a university, responsible for robotic process automation |
 
-**Languages:** Arabic (native) · German C1 · English C1
+**Languages:** Arabic (native) · German (working language) · English (good) · Turkish (basic)
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/anas-haj-naeif-13b3a63a9)
 
