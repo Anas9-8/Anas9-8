@@ -30,4 +30,4 @@ Every project runs in the browser without signing up, has tests, a blueprint in 
 
 **Training project in a team:** [Rakuten MLOps](https://github.com/flemerb/rakproj), sorting products into 27 categories.
 
-<sub>All projects use invented or public data and were built with the help of AI tools. Each repository contains a simple explanation in German (<code>ERKLAERUNG.md</code>).</sub>
+<sub>All projects use invented or public data and were built with the help of AI tools. Each repository contains a simple explanation in German (<code>ERKLAERUNG.md</code>). The window view in the picture of Plan to Package is an adjusted <a href="https://commons.wikimedia.org/wiki/File:Heidelberg_Alte_Br%C3%BCcke_(24596992768).jpg">photo of Heidelberg by salomon10</a> (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</sub>
