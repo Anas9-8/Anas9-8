@@ -6,6 +6,11 @@
 
 <p align="center"><a href="https://anas9-8.github.io/"><img src="bilder/demo.svg" height="48" alt="Enter the building"></a></p>
 
+> [!IMPORTANT]
+> **These are working programs, not only 3D pictures.**
+> Open a project, scroll below the 3D room, enter your own data and get a result. No sign-up.
+> **[▶ Try the projects](https://anas9-8.github.io/#projekte)**
+
 ## Seven windows, seven problems
 
 <table>
